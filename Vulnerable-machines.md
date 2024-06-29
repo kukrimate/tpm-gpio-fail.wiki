@@ -1,0 +1,5 @@
+- Dell OptiPlex 3050
+- Dell Precision Tower 3620
+- Lenovo ThinkPad T480
+- All ASUS H110 boards I could test
+- All ASUS H610 boards I could test
